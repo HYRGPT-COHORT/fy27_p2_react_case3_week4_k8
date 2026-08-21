@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Product image placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e6eef8" />
+      <stop offset="100%" stop-color="#f8fbff" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)" />
+  <g fill="none" stroke="#9fb4cc" stroke-width="10" opacity="0.9">
+    <rect x="140" y="120" width="520" height="360" rx="24" />
+    <circle cx="300" cy="250" r="52" />
+    <path d="M210 420l105-112 88 88 56-56 132 80" />
+  </g>
+  <text x="400" y="520" text-anchor="middle" font-size="34" fill="#5b6f86" font-family="Segoe UI, Tahoma, sans-serif">
+    Image not available
+  </text>
+</svg>
